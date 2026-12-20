@@ -142,3 +142,14 @@ footer{height:88px;font-size:14px}footer img{width:72px}footer span{font-size:12
 .program-block{padding:32px 0 36px}.village-intro{grid-template-columns:1fr;gap:13px}.resident-list{grid-template-columns:1fr 1fr}.info-grid>div,.resident-list>div{padding:13px 12px}.info-grid b,.resident-list b{font-size:16px}.info-grid p,.resident-list p{font-size:14px}.diagram figcaption{padding:10px 11px}.diagram figcaption b{font-size:16px}.diagram figcaption span{font-size:11px}.map-legend{padding:9px 10px;gap:6px 12px;font-size:12px}.floor-pair{grid-template-columns:1fr;gap:16px}.site-plan{padding:8px;gap:4px;grid-template-rows:29px 68px 51px 90px 76px 33px}.site-plan>div{padding:3px}.site-plan b{font-size:14px}.site-plan small{font-size:11px}.site-main b{font-size:22px}.site-plan .site-tools{grid-column:1/4}.site-plan .site-main,.site-plan .site-yard{grid-column:4/10}.site-plan .site-deck{grid-column:4/10}.site-plan .site-annex{grid-column:10/13}.annex-layout{grid-template-columns:1fr;gap:18px}.annex-pass{min-height:190px}.rule-strip p{grid-template-columns:85px 1fr}.callout{padding:12px 11px;gap:9px}
 }
 @media(max-width:360px){.site-plan small{font-size:10px}.site-plan b{font-size:12px}.room b{font-size:12px}.room small{font-size:10px}.info-grid,.resident-list{gap:8px}}
+
+/* Individually normalized interview portraits; consistent face scale and eye line. */
+#faces a img{height:88%;width:auto;min-width:116%;left:50%;top:0;object-fit:cover;object-position:center top;transform:translateX(-50%) skewX(6deg)}
+#faces a:hover img,#faces a:focus-visible img{transform:translateX(-50%) skewX(6deg) scale(1.025)}
+.village-map{margin:26px 0;box-shadow:5px 5px #6888a8;background:#f3e8d6}
+.village-map a,.village-map img{display:block;width:100%;height:auto}
+@media(max-width:760px){
+#faces a img{height:100%;min-width:110%;transform:translateX(-50%) skewX(5deg)}
+#faces a:nth-child(n+4) img{height:76%}
+#faces a:hover img,#faces a:focus-visible img{transform:translateX(-50%) skewX(5deg) scale(1.025)}
+}
