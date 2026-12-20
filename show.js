@@ -12,7 +12,7 @@ const modes=[
  ['파일럿 첫날','첫 장면부터 합류하기','6월 1일 오전, 오프비트의 매니저로 별내민박에 왔다. 승합차 문을 열기 직전, 조연출에게 문자를 보낸다. “민준이 지금 내려도 될까요?”'],
  ['자유 설정','기존 인연과 장소 정하기','나는 별내리에서 나고 자란 사진작가다. 추하루와는 데뷔 전부터 아는 사이. 파일럿 녹화가 끝난 날 저녁, 별내슈퍼 앞에서 오랜만에 하루를 마주친다. “너 아직도 저 아이스크림 먹어?”']
 ];
-$('#faces').innerHTML=cast.map(([key,name],i)=>`<a href="#cast" data-cast="${i}" data-person="${key}" aria-label="${name} 소개"><img src="assets/hero/${key}.webp" alt="${name}" fetchpriority="high"><span>${name}</span></a>`).join('');
+$('#faces').innerHTML=cast.map(([key,name],i)=>`<a href="#cast" data-cast="${i}" data-person="${key}" aria-label="${name} 소개"><img src="assets/arrival/${key}.webp" alt="${name}" fetchpriority="high"><span>${name}</span></a>`).join('');
 $('.stars').innerHTML=[[5,44,34],[11,73,14],[17,51,24],[24,69,36],[30,42,14],[35,82,18],[65,80,19],[71,37,32],[77,64,23],[86,49,19],[96,72,46],[91,28,12]].map(([x,y,n],i)=>`<svg viewBox="0 0 24 24" style="left:${x}%;top:${y}%;width:${n}px"><use href="#${i%3?'shine':'star'}"/></svg>`).join('');
 $('.portraits').innerHTML=cast.map(([k,n],i)=>`<button data-cast="${i}" aria-controls="bio"><img loading="lazy" src="assets/cast/${k}-thumb.webp" alt="">${n}</button>`).join('');
 function bio(i){

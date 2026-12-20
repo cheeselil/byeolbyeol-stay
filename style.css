@@ -153,3 +153,5 @@ footer{height:88px;font-size:14px}footer img{width:72px}footer span{font-size:12
 #faces a:nth-child(n+4) img{height:76%}
 #faces a:hover img,#faces a:focus-visible img{transform:translateX(-50%) skewX(5deg) scale(1.025)}
 }
+
+.floor a,.floor img{display:block;width:100%;height:auto}
