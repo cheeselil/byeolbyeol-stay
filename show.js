@@ -23,11 +23,11 @@ const modes=[
 const commands=[['OOC','설정과 연출 상의'],['요약','지난 이야기 압축'],['점검','설정과 진행 오류 확인'],['커뮤','지금 뜬 인기글과 댓글'],['폰 허민준','지정 인물의 휴대폰'],['단톡','여섯 출연진의 단톡방'],['제작진톡','카메라 뒤 업무 대화'],['인스타 추하루','지정 인물의 피드'],['나무위키 나','인물 또는 내 공개 이력'],['대중반응','여론과 호감도 변화'],['별내리평판','주민들이 보는 멤버들과 나'],['이벤트','새로운 상황으로 한 턴 진행']];
 $('#faces').innerHTML=cast.map(([key,name],i)=>`<a href="#cast" data-cast="${i}" aria-label="${name} 소개"><img src="assets/${key}.webp" alt="${name}" fetchpriority="high"><span>${name}</span></a>`).join('');
 $('.stars').innerHTML=[[5,44,34],[11,73,14],[17,51,24],[24,69,36],[30,42,14],[35,82,18],[65,80,19],[71,37,32],[77,64,23],[86,49,19],[96,72,46],[91,28,12]].map(([x,y,n],i)=>`<svg viewBox="0 0 24 24" style="left:${x}%;top:${y}%;width:${n}px"><use href="#${i%3?'shine':'star'}"/></svg>`).join('');
-$('.portraits').innerHTML=cast.map(([k,n],i)=>`<button data-cast="${i}" aria-controls="bio"><img loading="lazy" src="assets/${k}.webp" alt="">${n}</button>`).join('');
+$('.portraits').innerHTML=cast.map(([k,n],i)=>`<button data-cast="${i}" aria-controls="bio"><img loading="lazy" src="assets/cast/${k}-thumb.webp" alt="">${n}</button>`).join('');
 function bio(i){
  const [k,name,role,age,q,t]=cast[i];
  $$('.portraits button').forEach((b,n)=>b.setAttribute('aria-pressed',i===n));
- $('#bio').innerHTML=`<img src="assets/${k}.webp" alt="${name}"><div><b>${role} · ${age}세</b><h3>${name}</h3><blockquote>“${q}”</blockquote><p>${t}</p></div>`
+ $('#bio').innerHTML=`<img src="assets/cast/${k}-detail.webp" alt="${name}"><div><b>${role} · ${age}세</b><h3>${name}</h3><blockquote>“${q}”</blockquote><p>${t}</p></div>`
 }
 bio(0);$$('[data-cast]').forEach(b=>b.onclick=()=>bio(+b.dataset.cast));
 $('.ico-nav').innerHTML=features.map(([id,ic,n])=>`<a href="#${id}">${svg(ic)}${n}</a>`).join('');
