@@ -6,7 +6,7 @@
 <meta name="description" content="올여름, 별내민박에 여섯 스타가 모인다! 마을의 여름 야시장과 예능 정규 편성을 건 별★별스테이의 첫 촬영이 시작됩니다.">
 <meta name="theme-color" content="#0e2443"><meta property="og:title" content="별★별스테이 | 별내리로 놀러 와!">
 <meta property="og:description" content="여섯 스타의 좌충우돌 시골 합숙기. 첫날부터, 혹은 당신이 원하는 장면부터 함께하세요.">
-<link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="style.css"><script defer src="show.js?v=2"></script>
+<link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="style.css?v=3"><script defer src="show.js?v=3"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -23,7 +23,7 @@
 <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4V3H3v12h1"/></symbol>
 </defs></svg>
 <header><div class="bar"><a class="brand" href="#poster" aria-label="별별스테이 첫 화면"><img src="assets/logo.webp" alt="별별스테이"></a>
-<nav aria-label="메뉴"><a href="#about">기획 의도</a><a href="#cast">출연진</a><a href="#program">프로그램</a><a href="#guide">단축어</a></nav>
+<nav aria-label="메뉴"><a href="#about">기획 의도</a><a href="#cast">출연진</a><a href="#program">프로그램</a></nav>
 <a class="cta" href="#start"><svg><use href="#ticket"/></svg>시작 설정</a><button class="hamb" aria-expanded="false" aria-label="메뉴"><i></i><i></i><i></i></button></div></header>
 <main>
 <section class="hero" id="poster" aria-label="별별스테이 단체 포스터">
@@ -45,25 +45,131 @@
 <h2>이 멤버로 망하면…<br><em>우리 진짜 큰일 납니다!</em></h2>
 <p class="lead">첫 촬영부터 정규 편성이 걸렸다!<br>제작진이 애타게 기다리는 건 시청률, 별내리 주민들이 기다리는 건?</p>
 <figure class="panorama"><img src="assets/stay.webp" alt="숲으로 둘러싸인 별내민박의 앞마당과 본관"></figure>
-<div class="intro"><h3>다시 한 번,<br><strong>별밤장에 불을!</strong></h3>
-<div><p>우회도로가 생기고 마지막 직행버스마저 끊긴 강원도 별내리. 한때 피서객으로 북적이던 민박은 문을 닫았고, 폐교 운동장의 여름 야시장 ‘별밤장’도 자취를 감췄습니다.</p>
-<p>그 민박에 여섯 스타가 짐을 풀었습니다. 복숭아밭에 일손을 보태고, 저녁밥을 짓고, 밤이면 별채 열쇠 하나에 목숨을 거는 사이… 올여름엔 이 마을에 다시 사람들이 찾아올까요?</p></div></div>
+<div class="intro"><h3>스타 여섯 명의<br><strong>시골 합숙 도전!</strong></h3><div><p>화려한 무대를 떠나 마을에서 함께 살아가는 여섯 스타. 마을 일도 돕고, 밥도 짓고, 매일 다른 미션에 도전합니다. 정규 편성과 별내리의 여름을 건 첫 촬영이 지금 시작됩니다.</p></div></div>
 </div></section>
-<section id="start" class="night section"><div class="bound"><div class="cap">시작 설정</div><h2>당신의 <em>첫 장면</em>은?</h2>
+
+<section class="section paper" id="cast"><div class="bound"><div class="cap">고정 출연진</div><h2>별내민박에 <em>누가 왔을까?</em></h2>
+<div class="portraits"></div><div id="bio" aria-live="polite"></div></div></section>
+<section id="program" class="section night"><div class="bound"><div class="cap">프로그램 안내</div><h2>별내리에서 <em>살아남기</em></h2>
+<div class="ico-nav">
+<a href="#town"><svg><use href="#tree"/></svg>별내리</a>
+<a href="#house"><svg><use href="#home"/></svg>민박 생활</a>
+<a href="#mission"><svg><use href="#flag"/></svg>미션</a>
+<a href="#penalty"><svg><use href="#bowl"/></svg>벌칙</a>
+<a href="#annex"><svg><use href="#key"/></svg>별채 특권</a>
+<a href="#rec"><svg><use href="#cam"/></svg>촬영과 방송</a>
+</div>
+<div class="program-detail">
+<article id="town" class="program-block">
+<div class="program-heading"><span><svg><use href="#tree"/></svg> 별내리</span><h3>다시 한 번, <em>별밤장에 불을!</em></h3></div>
+<div class="village-intro"><p>강원도 산골, 옥빛 계곡과 잣나무 숲, 밤마다 쏟아지는 은하수로 이름났던 별내리. 한때 피서객으로 북적였지만 우회도로가 생기고 직행버스마저 끊기면서 빈집이 늘었고, 복숭아밭은 일손과 판로가 부족해졌습니다.</p><p>주민들이 함께 지었던 별내민박과 폐교 운동장의 여름 야시장 ‘별밤장’을 다시 살리는 것이 이번 방송의 목표! 여섯 스타는 마을 일을 도우며 별내리의 매력을 알립니다. 방송으로 생긴 관심이 실제 방문과 농산물 판매로 이어져야 마을도 살아날 수 있어요.</p></div>
+<figure class="diagram town-map">
+<figcaption><b>별내리 마을 지도</b><span>주요 장소 안내 · 개념도</span></figcaption>
+<svg viewBox="0 0 760 470" role="img" aria-label="마을 입구에서 회관과 슈퍼, 별내민박, 폐교 운동장과 복숭아밭을 지나 은하소 계곡과 잣나무 숲길, 별마루로 연결되는 별내리 개념도">
+<defs>
+<pattern id="map-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b9c8b8" stroke-width=".6"/></pattern>
+<g id="map-tree" stroke="#2a5760" stroke-width="2"><path d="M0-23-13-4h6L-17 10h34L7-4h6Z" fill="#60918a"/><path d="M0 10v9" stroke="#705744" stroke-width="4"/></g>
+<g id="map-peach"><circle r="13" fill="#88a67c" stroke="#567c64" stroke-width="2"/><circle cx="-4" cy="-3" r="4" fill="#e6a58d" stroke="none"/><circle cx="5" cy="4" r="3.7" fill="#e6a58d" stroke="none"/></g>
+<g id="map-house"><path d="M-21-3 0-21 21-3" fill="#e4ba68" stroke="#173653" stroke-width="3"/><rect x="-16" y="-3" width="32" height="22" fill="#fff1c6" stroke="#173653" stroke-width="2"/><path d="M-4 18V5h8v13" fill="#718da5" stroke="#173653" stroke-width="2"/></g>
+</defs>
+<rect width="760" height="470" fill="#edf0d9"/><rect width="760" height="470" fill="url(#map-grid)"/>
+<path d="M0 175Q80 110 166 156T310 130 423 36L760 0V180Q690 150 640 206T497 230Q422 185 341 225L0 270Z" fill="#c8d6b5"/>
+<path d="M0 390Q110 345 170 385T337 385 483 424 760 368V470H0Z" fill="#d4dfc1"/>
+<path d="M740-12Q635 53 674 104T607 177 579 244 649 307 580 367 502 480" fill="none" stroke="#a4cfd2" stroke-width="52" stroke-linecap="round"/>
+<path d="M740-12Q635 53 674 104T607 177 579 244 649 307 580 367 502 480" fill="none" stroke="#6daebd" stroke-width="24" stroke-linecap="round"/>
+<g fill="#edf5dd" opacity=".85"><path d="M655 81q9 2 17-4M588 223q12-5 20 1M622 306q10-5 18 0M558 387q11-4 18-1" stroke="#edf5dd" stroke-width="4" fill="none"/></g>
+<path d="M70 480V390Q70 353 108 353H325Q354 353 354 317V260Q354 238 322 238H250Q225 238 225 212V170Q225 149 258 149H393Q433 149 433 113V66" fill="none" stroke="#fff9e6" stroke-width="22" stroke-linecap="round"/>
+<path d="M70 480V390Q70 353 108 353H325Q354 353 354 317V260Q354 238 322 238H250Q225 238 225 212V170Q225 149 258 149H393Q433 149 433 113V66" fill="none" stroke="#b18c64" stroke-width="3" stroke-dasharray="4 9"/>
+<path d="M355 294Q403 279 458 292T553 276Q528 218 505 189T433 66" fill="none" stroke="#bb9b64" stroke-width="6" stroke-dasharray="3 11" stroke-linecap="round"/>
+<rect x="112" y="244" width="154" height="84" rx="8" fill="#e2cba0" stroke="#b99a65" stroke-width="2"/>
+<rect x="122" y="254" width="134" height="64" rx="4" fill="#ead8b4" stroke="#fff6dc" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M276 284h56v-37h-56Z" fill="#e5b96a" stroke="#9c7849" stroke-width="2"/>
+<g><use href="#map-peach" x="384" y="327"/><use href="#map-peach" x="418" y="327"/><use href="#map-peach" x="452" y="327"/><use href="#map-peach" x="486" y="327"/><use href="#map-peach" x="384" y="360"/><use href="#map-peach" x="418" y="360"/><use href="#map-peach" x="452" y="360"/><use href="#map-peach" x="486" y="360"/></g>
+<g><use href="#map-tree" x="467" y="135"/><use href="#map-tree" x="497" y="121"/><use href="#map-tree" x="527" y="142"/><use href="#map-tree" x="550" y="110"/><use href="#map-tree" x="489" y="166"/><use href="#map-tree" x="552" y="164"/><use href="#map-tree" x="61" y="187"/><use href="#map-tree" x="97" y="170"/><use href="#map-tree" x="128" y="194"/></g>
+<g><use href="#map-house" x="134" y="389"/><use href="#map-house" x="236" y="389"/><use href="#map-house" x="286" y="108" transform="translate(-65 -25) scale(1.23)"/><use href="#map-house" x="171" y="127"/></g>
+<path d="M365 34Q432 9 500 30L484 75H380Z" fill="#b8d09b" stroke="#88a872" stroke-width="2"/>
+<g fill="#ffd856" stroke="#173653" stroke-width="2"><path d="M433 23l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2Z"/><path d="M477 23l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/></g>
+<g fill="#173653" stroke="none" font-size="19" font-weight="800" text-anchor="middle">
+<text x="429" y="84">별마루</text><text x="512" y="185">잣나무 숲길</text><text x="670" y="253">은하소 계곡</text><text x="187" y="293">별밤장</text><text x="187" y="313" font-size="13">폐교 운동장</text><text x="427" y="397">복숭아 과수원</text><text x="132" y="427">마을회관</text><text x="236" y="427">별내슈퍼</text><text x="70" y="455" font-size="15">마을 입구</text></g>
+<g transform="translate(278 58)"><rect x="-64" y="-21" width="128" height="32" rx="4" fill="#ffdb59" stroke="#173653" stroke-width="2"/><text y="2" text-anchor="middle" fill="#173653" stroke="none" font-size="19" font-weight="900">별내민박</text></g>
+<path d="M288 70v17" stroke="#173653" stroke-width="2" stroke-dasharray="3 4"/>
+<g fill="#fff4a2" stroke="#b1a464" stroke-width="1"><circle cx="615" cy="203" r="5"/><circle cx="641" cy="213" r="3"/><circle cx="631" cy="239" r="4"/><circle cx="550" cy="253" r="4"/></g>
+<g transform="translate(710 420)" fill="#173653" stroke="#173653"><path d="M0-22 9 8 0 4-9 8Z"/><text x="0" y="-28" text-anchor="middle" font-size="14" stroke="none">N</text></g>
+</svg>
+<div class="map-legend"><span><i class="road"></i> 마을길</span><span><i class="trail-key"></i> 산책로</span><span><i class="water"></i> 계곡</span><span><i class="spot"></i> 촬영 거점</span></div>
+</figure>
+<div class="info-grid village-places">
+<div><b>별밤장 · 폐교 운동장</b><p>주민들의 옛 여름 야시장. 다시 열어야 할 마을의 중심.</p></div>
+<div><b>복숭아 과수원</b><p>한태식과 딸 유경이 수확·직판·택배를 맡는 일손 돕기 장소.</p></div>
+<div><b>은하소 계곡</b><p>옥빛 물과 너른 암반이 있는 피서 명소. 초여름 해 질 무렵엔 반딧불이.</p></div>
+<div><b>잣나무 숲길 · 별마루</b><p>숲길 너머 별이 쏟아지는 초지. 산책과 밤하늘 감상에 제격.</p></div>
+</div>
+<h4 class="mini-title">별내리 사람들</h4>
+<div class="resident-list">
+<div><b>최만복</b><small>이장 · 64세</small><p>별밤장 재개가 목표. “잠깐이면 돼” 했다가 해 질 때까지 일할지도.</p></div>
+<div><b>오복자</b><small>별내슈퍼 · 72세</small><p>동네 소식통. 배우는 극 중 이름으로 부르는 정겨운 슈퍼 주인.</p></div>
+<div><b>한태식</b><small>과수원 · 55세</small><p>말수 적고 솜씨로 평가. 무단으로 밭에 들어오는 외지인을 경계한다.</p></div>
+<div><b>한유경</b><small>직판·택배 · 30세</small><p>귀향해 농산물 판매를 맡고 있는 데이팝 팬.</p></div>
+<div><b>윤정임</b><small>전 민박지기 · 68세</small><p>민박 열쇠와 옛 별밤장 장부를 간직한 주민.</p></div>
+</div>
+</article>
+<article id="house" class="program-block">
+<div class="program-heading"><span><svg><use href="#home"/></svg> 민박 생활</span><h3>여섯 명이 한 지붕 아래!</h3></div>
+<p>별내민박은 영업 중인 숙소가 아닌 출연진의 합숙소입니다. 식사 준비부터 장보기, 청소와 설거지까지 직접 해결해야 해요.</p>
+<figure class="diagram house-diagram">
+<figcaption><b>별내민박 배치도</b><span>외부 공간 · 개념도</span></figcaption>
+<div class="site-plan">
+<div class="site-woods">숲길 → 은하소 계곡</div>
+<div class="site-fire"><i>✦</i><b>뒤뜰 캠프파이어장</b><small>화로 · 통나무 의자 · 장작</small></div>
+<div class="site-deck"><b>테라스 / 바비큐장</b><small>거실·주방에서 출입</small></div>
+<div class="site-main"><b>본관</b><small>2층 원목 건물</small></div>
+<div class="site-annex"><svg><use href="#key"/></svg><b>별채</b><small>특권 숙소</small></div>
+<div class="site-yard"><b>앞마당</b><small>아침 집합 · 단체 미션</small></div>
+<div class="site-tools"><b>야외 수도</b><small>장화 · 농기구 창고</small></div>
+<div class="site-entry">▼ 입구 / 마을회관 방향</div>
+</div></figure>
+<div class="floor-pair">
+<figure class="diagram floor"><figcaption><b>1F · 공동생활 및 촬영</b></figcaption>
+<div class="floor-grid first-floor">
+<div class="room deck">테라스 출입</div><div class="room kitchen"><b>주방</b><small>냉장고 · 아일랜드</small></div><div class="room dining"><b>다이닝룸</b><small>긴 식탁</small></div>
+<div class="room living"><b>거실</b><small>통유리창 · 소파 · 탁자</small></div><div class="room interview"><b>개인 인터뷰룸</b></div><div class="room staff"><b>제작진 대기실</b><small>별도 외부 출입구 ↗</small></div>
+<div class="room corridor">복도</div><div class="room utility"><b>공용 화장실 / 세탁실</b></div><div class="room stairs">계단 ↑</div><div class="room entry"><b>현관</b><small>신발장 · 짐 보관</small></div>
+</div></figure>
+<figure class="diagram floor"><figcaption><b>2F · 출연진 숙소</b></figcaption>
+<div class="floor-grid second-floor">
+<div class="room window"><b>별마루 전망 창가</b><small>2인용 소파</small></div>
+<div class="room men"><b>남성 숙소</b><small>공동 침실 · 개인 침구 · 옷장</small></div><div class="room women"><b>여성 숙소</b><small>공동 침실 · 개인 침구 · 화장대</small></div><div class="room hall">복도</div><div class="room bath-m"><b>남성 욕실</b></div><div class="room bath-w"><b>여성 욕실</b></div><div class="room stairs">계단 ↓</div>
+</div></figure>
+</div>
+<div class="callout"><svg><use href="#cam"/></svg><p>욕실은 촬영하지 않으며 사적 공간에 무단으로 들어갈 수 없습니다. 제작진 대기실의 대화도 출연진이 자동으로 알 수 없어요.</p></div>
+</article>
+<article id="mission" class="program-block">
+<div class="program-heading"><span><svg><use href="#flag"/></svg> 미션</span><h3>오늘의 승자는 누구?</h3></div>
+<p>매일 공개되는 미션을 통해 별채 이용권을 획득합니다. 승리 조건·제한 시간·팀전 보상 배분·동점 처리는 시작 전에 공지됩니다.</p>
+<div class="info-grid mission-grid"><div><b>개인전</b><p>생활 능력, 순발력, 퀴즈로 겨루는 승부.</p></div><div><b>팀 대항전</b><p>팀워크와 전략, 때로는 동맹과 협상.</p></div><div><b>복불복</b><p>선택 하나로 보상이 뒤집히는 운 시험.</p></div><div><b>추리 · 비밀 임무</b><p>단서를 찾아내거나 들키지 않고 목표 달성.</p></div><div><b>제작진 대결</b><p>PD와의 협상부터 직접 겨루는 한 판까지.</p></div><div><b>생활 속 작은 내기</b><p>메뉴 선택권, 설거지 면제 등을 걸고 승부.</p></div></div>
+</article>
+<article id="penalty" class="program-block">
+<div class="program-heading"><span><svg><use href="#bowl"/></svg> 벌칙</span><h3>설거지, 누구 몫이죠?</h3></div>
+<p>미션에 따라 달라지는 생활형 벌칙. 아래는 방송에서 등장할 수 있는 예시이며, 실제 벌칙은 제작진이 미션마다 정합니다.</p>
+<div class="info-grid penalties"><div><b>집안일 담당</b><p>설거지 · 가마솥 닦기 · 공용 공간 정리</p></div><div><b>식사 준비</b><p>아침밥 짓기 · 장보기 · 재료 손질</p></div><div><b>선택권 상실</b><p>메뉴나 생활용품 선택 순서 양보</p></div><div><b>추가 심부름</b><p>마을에서 필요한 물품 가져오기 · 소품 정리</p></div><div><b>예능 벌칙</b><p>즉석 장기자랑 · 우스꽝스러운 소품 착용</p></div><div><b>혜택 놓치기</b><p>별채 이용권, 설거지 면제 등 해당 미션 보상 미획득</p></div></div>
+<div class="callout"><svg><use href="#flag"/></svg><p>게임 승패와 별개로 주민과 약속한 일은 마무리해야 합니다. 모든 일상이 미션이나 벌칙으로 바뀌는 것은 아니에요.</p></div>
+</article>
+<article id="annex" class="program-block">
+<div class="program-heading"><span><svg><use href="#key"/></svg> 별채 특권</span><h3>하룻밤의 주인은 단 한 명</h3></div>
+<div class="annex-layout"><div class="annex-pass"><svg><use href="#key"/></svg><b>별채 이용권</b><strong>오늘의 우승자</strong><small>당일 ~ 다음 날 아침</small></div><div class="info-grid annex-perks"><div><b>독립 침실</b><p>공동 숙소 대신 혼자 쉴 수 있는 침실.</p></div><div><b>개인 욕실</b><p>다른 출연진과 공유할 필요 없는 전용 욕실.</p></div><div><b>작은 거실</b><p>북적이는 본관을 벗어난 휴식 공간.</p></div><div><b>전용 툇마루</b><p>화단 옆 독채에서 조용히 보내는 시간.</p></div></div></div>
+<div class="rule-strip"><p><b>양도 가능</b> 이용권을 다른 사람에게 넘길 수 있어요.</p><p><b>동반 초대</b> 초대받은 사람이 수락해야 함께 이용할 수 있어요.</p><p><b>매일 초기화</b> 이용권은 다음 날 아침 만료되며 이월되지 않아요.</p></div>
+</article>
+<article id="rec" class="program-block"><div class="program-heading"><span><svg><use href="#cam"/></svg> 촬영과 방송</span><h3>카메라가 꺼지고 난 뒤</h3></div>
+<figure class="interview-image"><img src="assets/interview.webp" loading="lazy" alt="별내민박 개인 인터뷰룸"></figure>
+<div class="info-grid"><div><b>REC / OFF</b><p>촬영 중이면 카메라와 분량을 의식하고, 촬영이 끝나면 각자의 일상과 피로, 직업상의 경계가 드러나요. 카메라 사각지대가 곧 촬영 종료는 아닙니다.</p></div><div><b>개인 인터뷰</b><p>같은 사건도 출연진마다 다른 대답이 나옵니다. 인터뷰 내용은 전해 듣거나 공개된 방송을 보기 전엔 알 수 없어요.</p></div><div><b>파일럿과 정규 편성</b><p>파일럿의 반응으로 정규 편성과 후속 촬영이 결정됩니다. 정규 편성 시 3개월 합숙, 주말 저녁 주 1회 방영 예정.</p></div><div><b>대중의 반응</b><p>촬영과 방영 사이에는 시차가 있어요. 공개된 내용만 여론에 반영되며, 인지도·대중 호감도·마을 신뢰는 별개입니다.</p></div></div>
+</article>
+</div></div></section>
+<section id="start" class="paper section"><div class="bound"><div class="cap">시작 설정</div><h2>당신의 <em>첫 장면</em>은?</h2>
 <p class="lead">매니저, 제작진, 마을 주민까지. 고정 출연진 여섯 명 곁에서 어떤 역할로 함께할지 정해 보세요.</p>
 <div class="starts">
 <article><b>START 01</b><h3>파일럿 첫날</h3><small>6월 1일 토요일 오전 10시 15분 · 별내민박 앞마당</small><p>우혁과 소리, 재휘가 다음 도착자를 점치기 시작했다. 골목 끝에서 승합차 소리가 들리고, 세 사람이 동시에 대문을 돌아보는데…</p><strong>지금, 대문 앞엔 누가 있을까?</strong><p>밴에서 내리는 매니저도, 카메라 뒤에서 첫 큐를 주는 PD도 좋아요. 이름과 역할을 정하고 첫마디를 건네 보세요.</p><button data-sample="0">첫 장면 예시 보기</button></article>
 <article><b>START 02</b><h3>자유 설정</h3><small>원하는 시점 · 장소 · 직업 · 기존 인연</small><p>해 질 무렵 복숭아밭일 수도, 녹화가 끝난 뒤 조용한 테라스일 수도 있다. 짐을 풀던 누군가가 익숙한 목소리를 알아듣고 고개를 드는데…</p><strong>우리, 전에 만난 적 있죠?</strong><p>이미 아는 사이로 시작해도 좋아요. 언제 어디서 누구와 어떤 일이 있었는지 직접 정해서 장면을 열어 보세요.</p><button data-sample="1">첫 장면 예시 보기</button></article>
 </div>
-</div></section>
-<section class="section paper" id="cast"><div class="bound"><div class="cap">고정 출연진</div><h2>별내민박에 <em>누가 왔을까?</em></h2>
-<div class="portraits"></div><div id="bio" aria-live="polite"></div></div></section>
-<section id="program" class="section night"><div class="bound"><div class="cap">프로그램 안내</div><h2>별내리에서 <em>살아남기</em></h2>
-<div class="ico-nav"></div><div class="features"></div>
-</div></section>
-<section id="guide" class="section paper"><div class="bound"><div class="cap">플레이 가이드</div><h2>촬영장 안팎이 <em>궁금할 때</em></h2><p class="lead">채팅창에서 쓸 수 있는 단축어 12가지. 눌러서 예시를 복사해 보세요.</p>
-<div class="codes"></div><p class="note">본편이 진행되는 단축어는 <b>/이벤트</b> 하나예요. 폰과 단톡을 구경해도 인물들은 그 내용을 알게 되지 않아요.</p>
-<a class="cta" href="#start"><svg><use href="#ticket"/></svg>내 첫 장면 고르기</a>
 </div></section>
 </main>
 <footer><img src="assets/logo.webp" alt="별별스테이"><span>별★별스테이　 SEASON 1</span><a href="#poster">맨 위로</a></footer>
